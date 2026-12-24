@@ -59,3 +59,9 @@ That writes `assets/montecarlo-results.json`, which the page loads on render.
 ## Sources
 
 See the "Sources & caveats" section in `index.html`.
+
+## License
+
+The analysis, its code and its text: BSD 3-Clause. See [LICENSE](LICENSE). The files in `sources/` are
+snapshots and summaries of other publishers' articles and reference pages, kept so that the analysis can be
+checked. They belong to those publishers and authors and are not covered by the license.
